@@ -122,3 +122,5 @@ The logs of the integration (Gladys, integration page) give the details.
 Everything stays on your local network: the integration only talks to your
 Domoticz. The access token and the password are stored as secrets by Gladys
 and never written to the logs.
+
+Domoticz and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

@@ -134,3 +134,5 @@ Les logs de l'intégration (Gladys, page de l'intégration) donnent le détail.
 Tout reste sur votre réseau local : l'intégration ne parle qu'à votre
 Domoticz. Le jeton d'accès et le mot de passe sont stockés comme des secrets
 par Gladys et ne sont jamais écrits dans les logs.
+
+Domoticz et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par leur titulaire.

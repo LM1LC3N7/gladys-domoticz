@@ -105,6 +105,7 @@ up to date at the end of every milestone.
 - **Fresh Domoticz quirk** (e2e only): after the setup wizard creates the
   admin, the https server only knows it after a restart; `domoticz-e2e.sh up`
   restarts the container.
+- 2026-12-08 — Logo: permitted; no terms, brand page or logo clause on https://www.domoticz.com (only a privacy page); logo = https://www.domoticz.com/images/logo.png (header of the site; top-right corner, the title stays visible); holder not readable (footer only says 'Domoticz ©'), so 'their respective owner'.
 
 ## Next patch
 
